@@ -1,0 +1,6 @@
+Vendor: Acme Office Supplies Ltd
+Invoice Number: INV-2026-0042
+Invoice Date: 2026-12-01
+Item: Printer paper x10  120.00
+Item: Ink cartridge x2   59.50
+Total: USD 179.50

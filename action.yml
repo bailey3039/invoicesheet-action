@@ -1,0 +1,27 @@
+name: InvoiceSheet Extract (Lite)
+description: Extract invoice number, date, vendor, total and currency from a single text-based PDF, txt or csv invoice into a summary CSV. No OCR.
+author: bailey3039
+branding:
+  icon: file-text
+  color: green
+inputs:
+  input-path:
+    description: Path to a single invoice file (text-based PDF, .txt or .csv)
+    required: true
+  output-path:
+    description: Path for the summary CSV output
+    required: false
+    default: invoice-summary.csv
+runs:
+  using: composite
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.x"
+    - name: Install pypdf
+      shell: bash
+      run: pip install --quiet pypdf
+    - name: Extract invoice fields
+      shell: bash
+      run: python "${{ github.action_path }}/extract_invoice.py" "${{ inputs.input-path }}" "${{ inputs.output-path }}"
