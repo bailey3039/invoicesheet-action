@@ -1,5 +1,5 @@
 name: InvoiceSheet Extract (Lite)
-description: Extract invoice number, date, vendor, total and currency from a single text-based PDF, txt or csv invoice into a summary CSV. No OCR.
+description: Extract invoice number, date, vendor, total & currency from one text-based PDF/txt/csv invoice to CSV. No OCR.
 author: bailey3039
 branding:
   icon: file-text
